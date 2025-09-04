@@ -9,7 +9,7 @@
 
 - 👯 I’m looking to collaborate on [Web Apps, UI/UX Design](https://mumi.my.id/#portfolio)
 
-- 👨‍💻 All of my projects are available at [https://mumi.my.id/](https://mumi.my.id/)
+- 👨‍💻 All of my projects are available at [https://mumi.my.id/](https://mumtazdev.my.id/)
 
 - 💬 Ask me about **php**
 
