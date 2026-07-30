@@ -33,12 +33,7 @@
 
 <br/>
 
-<!-- GitHub Trophies -->
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=mumtaz-arch&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="mumtaz-arch" />
-  </a>
-</div>
+
 
 ---
 
@@ -71,11 +66,11 @@
 
 <!-- Ganti "your-best-repo-1" dengan nama repository kamu! -->
 <div align="center">
-  <a href="https://github.com/mumtaz-arch/buku-induk">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mumtaz-arch&repo=buku-induk&theme=radical&bg_color=0D1117" alt="Repo 1" width="48%" />
+  <a href="https://github.com/mumtaz-arch/BKK-MAKN-ENDE">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=mumtaz-arch&repo=BKK-MAKN-ENDE&theme=radical&bg_color=0D1117" alt="Repo 1" width="48%" />
   </a>
-  <a href="https://github.com/mumtaz-arch/another-repo-name">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mumtaz-arch&repo=another-repo-name&theme=radical&bg_color=0D1117" alt="Repo 2" width="48%" />
+  <a href="https://github.com/mumtaz-arch/kasir-native">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=mumtaz-arch&repo=kasir-native&theme=radical&bg_color=0D1117" alt="Repo 2" width="48%" />
   </a>
 </div>
 
@@ -103,12 +98,12 @@
 ### GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mumtaz-arch&show_icons=true&locale=en&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Langs" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=mumtaz-arch&show_icons=true&locale=en&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Langs" />
 </div>
 <br/>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mumtaz-arch&show_icons=true&locale=en&theme=radical&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mumtaz-arch&theme=radical&hide_border=true&background=0D1117" alt="Streak Stats" width="48%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=mumtaz-arch&show_icons=true&locale=en&theme=radical&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=mumtaz-arch&theme=radical&hide_border=true&background=0D1117" alt="Streak Stats" width="48%" />
 </div>
 
 <br/>
