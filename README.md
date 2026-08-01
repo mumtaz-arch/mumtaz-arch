@@ -45,8 +45,8 @@
       <td width="60%">
         <ul>
           <li><strong>Current Focus:</strong> Expanding my skills in <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" align="center" /> and modern web architectures.</li>
-          <li><strong>Collaboration:</strong> Open to working together on <a href="https://mumi.my.id/#portfolio"><strong>Web Apps & UI/UX Design</strong></a>.</li>
-          <li><strong>Portfolio:</strong> Check out my latest work at <a href="https://mumtazdev.my.id/"><strong>mumtazdev.my.id</strong></a>.</li>
+          <li><strong>Collaboration:</strong> Open to working together on <a href="https://mum.my.id/"><strong>Web Apps & UI/UX Design</strong></a>.</li>
+          <li><strong>Portfolio:</strong> Check out my latest work at <a href="https://mum.my.id/"><strong>mum.my.id</strong></a>.</li>
           <li><strong>Tech Interests:</strong> Highly interested in <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" align="center" /> <img src="https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white" align="center" /> and robust backend systems.</li>
           <li><strong>Contact:</strong> Reach me via email at <strong>mumtaz.ntt@gmail.com</strong>.</li>
           <li><strong>Experiences:</strong> Learn more about my professional journey <a href="https://www.canva.com/design/DAGeqGdV5oA/cT6o9xzs9_4fh9urs5yTMA/view?utm_content=DAGeqGdV5oA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h4d68f0ff6d"><strong>Here</strong></a>.</li>
