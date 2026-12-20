@@ -12,7 +12,7 @@
   <a href="https://github.com/mumtaz-arch">
     <img src="https://komarev.com/ghpvc/?username=mumtaz-arch&label=Profile%20Views&color=FF007F&style=for-the-badge" alt="Profile views" />
   </a>
-  <a href="https://mumtazdev.my.id/">
+  <a href="https://mum.my.id/">
     <img src="https://img.shields.io/badge/Portfolio-Visit_My_Web-00F0FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:mumtaz.ntt@gmail.com">
